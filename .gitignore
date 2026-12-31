@@ -1,0 +1,17 @@
+# Python environments & caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+crop_mapping_2024/
+*.qgz~
+
+# Raw geospatial downloads & QGIS temp files
+data/
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.qgz~
