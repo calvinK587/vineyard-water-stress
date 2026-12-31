@@ -65,6 +65,7 @@ To avoid in-sample overfitting when flagging stress anomalies, all models were b
     4. py 04_analyze_vineyard_stress.py
 
 ## Tech Stack
-• Geospatial & Databases: PostgreSQL, PostGIS, QGIS (EPSG:3310)
-• Remote Sensing & APIs: Google Earth Engine (COPERNICUS/S2_SR_HARMONIZED), USDA Soil Data Access REST API
-• Python: geopandas, pandas, numpy, scikit-learn, xgboost, sqlalchemy, psycopg, earthengine-api, python-dotenv
+
+- **Geospatial & Databases:** PostgreSQL, PostGIS, QGIS (`EPSG:3310`)
+- **Remote Sensing & APIs:** Google Earth Engine (`COPERNICUS/S2_SR_HARMONIZED`), USDA Soil Data Access REST API
+- **Python:** `geopandas`, `pandas`, `numpy`, `scikit-learn`, `xgboost`, `sqlalchemy`, `psycopg`, `earthengine-api`, `python-dotenv`
